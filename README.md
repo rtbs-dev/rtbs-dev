@@ -1,6 +1,6 @@
-Research scientist and software engineer. PhD, Mechanical Engineering (University of Maryland, 2025). Seven years at NIST.
+I recover hidden structure from noisy, human-generated observations — then build open-source toolkits so other researchers can use the math without needing to derive it themselves. Along the way I picked up a PhD in Mechanical Engineering, spent seven years at NIST, and co-founded a community I'm still proud of.
 
-The core problem: recovering hidden structure from noisy, human-generated observations. The core method: applying mathematical results — *spanning forest distributions*, sparsity, Riemannian geometry — to inference problems that other people are solving with heuristics. The output: open-source toolkits encoded so that researchers who don't have the derivation can still use them.
+The core loop: apply a mathematical result — *spanning forest distributions*, sparsity, Riemannian geometry — to an inference problem people are solving with heuristics. Build a prototype. Realize nobody has actually implemented this. Ship a library.
 
 ---
 
@@ -41,11 +41,18 @@ The overlap is not accidental. Recovering what structure actually exists from no
 
 ### Community
 
-Co-founder and organizer, [Technical Language Processing Community of Interest](https://www.nist.gov/el/technical-language-processing-community-interest) (2020–present) — annual workshops drawing 80–100+ attendees from academia, government, and industry. The observation at the start: manufacturing, biomedical, and cultural heritage researchers were solving the same NLP problems and not finding each other.
+Co-founded the [Technical Language Processing Community of Interest](https://www.nist.gov/el/technical-language-processing-community-interest) (2020–present) because I kept watching manufacturing, biomedical, and cultural heritage researchers solve the same NLP problems without finding each other. Now we run annual workshops drawing 80–100+ attendees from academia, government, and industry.
 
-Adjunct faculty, Georgetown University, PPOL 628 "Text as Data" (2022) — original syllabus and [open textbook](https://tlp-coi.github.io/text-data-course) treating machine learning as engineering practice, not mysticism.
+Adjunct faculty, Georgetown University, PPOL 628 "Text as Data" (2022) — built an [open textbook](https://tlp-coi.github.io/text-data-course) from scratch on the conviction that machine learning is engineering practice, not mysticism. Reproducible by design; each chapter ships with DVC-backed data loaders.
 
 Member, Women in Network Science.
+
+---
+
+Also: board games that reward system thinking, baking as edible applied chemistry, Metroidvanias that respect the player's intelligence, and a garden whose lessons in graph theory are delivered the old-fashioned way — patience and root structure.
+
+> "A desire path is no more than the trace of a decision—less than that, an impulse—to find a new way to join what we know with what we have yet to discover."
+> <sub>—David Farrier</sub>
 
 ---
 
